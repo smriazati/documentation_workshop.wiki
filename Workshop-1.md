@@ -8,9 +8,10 @@ Workshop agenda:
 2. Discuss ways to present your creative work. Will you use a CMS, or build a site from scratch? How will you write about your work? How will you present it visually?
 3. Discuss information architecture, and learn how to draw site maps.  
 4. Set up a Wordpress installation using Godaddy's application manager
-5. Introduce the Wordpress interface
+5. Introduce the Wordpress interface and create a page
 6. Install a Wordpress theme
 7. Install a Wordpress plugin
+8. Create a site menu based on your site map
 
 Required materials:
 
@@ -18,7 +19,9 @@ Required materials:
 * a credit card number. If you do not have a web domain or hosting account, I'll walk you through how to purchase 1 year of these services from Godaddy for ~ $20
 * paper and something to write with
 
-For discussion:
+## Presenting Creative Work
+
+What content do you need for a documentation site? You should consider the story of your work, and the way to present your finished project to your users. How will your artist statement fit into your project? Will you build a portfolio site as well? 
 
 Portfolios we *liked*: 
 * TKTKTKTK
@@ -26,6 +29,26 @@ Portfolios we *liked*:
 Portfolios we did *not like*: 
 
 * TKTKTK
+
+
+## Information Architecture, Site Mapping and Planning Your Site's Content
+
+**Information Architecture** (IA) is organizing, structuring, and labeling content in an effective and sustainable way. IA techniques include site mapping, drawing, and for more complex projects, card sorting. [Read more about IA here](https://www.usability.gov/what-and-why/information-architecture.html)
+
+### Activity: Drawing Site Maps
+
+In the workshop, we will use paper and pencil to plan a potential site map for our documentation sites.
+
+### Writing about your work
+
+There are some [excellent writing prompts in this article](https://medium.freecodecamp.org/how-to-talk-about-your-side-projects-18b96f192817#.uakuzbj5l): 
+
+1. Start with the problem
+2. Define your approach
+3. Share the challenges you faced
+4. End with your results
+5. Follow-up with what you would do differently
+
 
 ## Purchasing domain & hosting from Godaddy
 
@@ -100,3 +123,38 @@ Explore the [Wordpress Theme Directory](https://wordpress.org/themes/). Click on
 * [Sydney](https://wordpress.org/themes/sydney/)
 * [Simple Perle](https://wordpress.org/themes/simple-perle/)
 * [Ignis](https://athemes.com/theme/ignis/)
+
+## Wordpress Plugins
+
+What is a plugin? Plugins are bundled pieces of functionality that are meant to work “out of the box”. Here are some functions a plugin might do: 
+
+* Lightbox can make images open bigger, in page overlay
+* Boost security
+* Integrate social media channels
+* Generate lists of related posts
+* Boost admin tools, like adding content duplication
+* Create new post types
+* Add new user roles
+* Add custom fields
+* Manage a contact form 
+
+[Read more about plugins here](http://www.wpbeginner.com/glossary/plugin/ 
+).
+
+### Plugins suggestions
+
+*** Only install plugins from the Wordpress directory. ** Look for plugins that have been updated recently and have lots of downloads.
+
+* [Featured Video Plus](https://wordpress.org/plugins/featured-video-plus/)
+* [Instagram Feed](https://wordpress.org/plugins/instagram-feed/)
+* [Simple Lightbox](https://wordpress.org/plugins/simple-lightbox/)
+* [Envira Gallery](https://enviragallery.com/)
+* [NextGen Gallery](https://www.imagely.com/wordpress-gallery-plugin/nextgen-gallery/)
+* [Social Media Icons](https://www.ultimatelysocial.com/)
+* [Easy Google Fonts](https://wordpress.org/plugins/easy-google-fonts/)
+* [Featherlight - Lightbox](https://wordpress.org/plugins/wp-featherlight/)
+* [Smush Image Compression](https://wordpress.org/plugins/wp-smushit/)
+
+## Wordpress Menus
+
+[See this article for a guide on how to build menus in Wordpress](https://codex.wordpress.org/WordPress_Menu_User_Guide)
