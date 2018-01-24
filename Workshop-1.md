@@ -21,10 +21,22 @@ Required materials:
 For discussion:
 
 Portfolios we *liked*: 
-* Send me 3 examples of online portfolios or project documentations that you DO like
+* TKTKTKTK
 
 Portfolios we did *not like*: 
 
-* 3 examples of those that you DO not
+* TKTKTK
 
+
+
+## What is Wordpress?
+
+WordPress is an open-source [content management system](https://en.wikipedia.org/wiki/Content_management_system). A content management system allows you to create content with templates, so you don’t have to code each page, and it offers other great benefits too:
+
+* Easy to customize content in any browser
+* Can add content with a WYSIWYG text editor
+* Can manage images without worrying about file paths
+* Pre-built themes = front-end displays for your site
+* Plugins = bundled pieces of functionality that can be added to your site
+* Lots of good documentation about how to use it, because the user community is massive
 
