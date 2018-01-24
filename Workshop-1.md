@@ -63,3 +63,40 @@ WordPress is an open-source [content management system](https://en.wikipedia.org
 ## Installing Wordpress
 
 [Follow these instructions to use the Godaddy Application Manager to install Wordpress](https://docs.google.com/presentation/d/1H4B-ViBiHMKwB4UstW3eQQkL3FJTOAPpJ5lnS5KsJkI/edit?usp=sharing)
+
+## Activity: Make an About page
+
+Let's learn how to make a page by creating an About page together. 
+
+1. Go to Pages > Add New
+2. Give the page a title, and click "Publish"
+3. Underneath the title, you should now see the permalink to your page. You can click this link to view your live page.
+4. Go to your Project 1 site, and copy a paragraph of text about you. Paste this paragraph into the WYSIWYG text editor. 
+5. Note that you can switch the text editor between "Visual" and "Text" mode. Visual mode helps you with formatting, and Text lets you write your content in HTML. 
+
+
+## Lecture: Wordpress Themes
+
+What is a Wordpress theme? From the [Wordpress Codex](https://codex.wordpress.org/Using_Themes):
+	
+*Fundamentally, the WordPress Theme system is a way to "skin" your weblog. Yet, it is more than just a "skin." Skinning your site implies that only the design is changed. WordPress Themes can provide much more control over the look and presentation of the material on your website. 
+A WordPress Theme is a collection of files that work together to produce a graphical interface with an underlying unifying design for a weblog. These files are called template files. A Theme modifies the way the site is displayed, without modifying the underlying software. Themes may include customized template files, image files style sheets, custom Pages, as well as any necessary PHP code files.* 
+
+
+## Activity: Install a theme
+
+
+Explore the [Wordpress Theme Directory](https://wordpress.org/themes/). Click on a theme, then click **Preview** to see it in action.
+
+1. Go to Appearance > Themes and search for a theme you like.
+2. Or, if you find a theme online, download the .zip file of the theme. Don’t unzip it. In your dashboard, go to Appearance > Themes, and click upload to upload the .zip file.
+3. You can install several themes at once, but only one can be active at a time. Don’t forget to **activate** your new the theme to put it to work.
+
+### Some theme examples
+
+* [Exposito](http://wpshower.com/themes/expositio/)
+* [Writee](https://www.scissorthemes.com/theme/writee/)
+* [Brand](https://wordpress.org/themes/brand/)
+* [Sydney](https://wordpress.org/themes/sydney/)
+* [Simple Perle](https://wordpress.org/themes/simple-perle/)
+* [Ignis](https://athemes.com/theme/ignis/)
