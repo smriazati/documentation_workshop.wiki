@@ -40,3 +40,7 @@ WordPress is an open-source [content management system](https://en.wikipedia.org
 * Plugins = bundled pieces of functionality that can be added to your site
 * Lots of good documentation about how to use it, because the user community is massive
 
+
+## Installing Wordpress
+
+[Follow these instructions to use the Godaddy Application Manager to install Wordpress](https://docs.google.com/presentation/d/1H4B-ViBiHMKwB4UstW3eQQkL3FJTOAPpJ5lnS5KsJkI/edit?usp=sharing)
