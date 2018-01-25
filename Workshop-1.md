@@ -24,12 +24,32 @@ Required materials:
 What content do you need for a documentation site? You should consider the story of your work, and the way to present your finished project to your users. How will your artist statement fit into your project? Will you build a portfolio site as well? 
 
 Portfolios we *liked*: 
-* TKTKTKTK
+* [http://www.deebaker.com/](http://www.deebaker.com/)
+* [http://torrybend.com/](http://torrybend.com/)
+* [http://casey.nyc/](http://casey.nyc/)
+* [http://jackywinter.com/](http://jackywinter.com/)
+* [http://www.legworkstudio.com/](http://www.legworkstudio.com/)
+* [https://stevenmengin.com/](https://stevenmengin.com/)
+* [https://www.klgraywill.com/](https://www.klgraywill.com/)
+* [http://estlinhaiss.com/](http://estlinhaiss.com/)
+* [https://waitbutwhy.com/](https://waitbutwhy.com/)
+* [https://sagmeisterwalsh.com/](https://sagmeisterwalsh.com/)
+* [http://pollenlondon.com/interactive-web-design/](http://pollenlondon.com/interactive-web-design/)
+* [http://www.thebeastisback.com/](http://www.thebeastisback.com/)
+* [http://malikafavre.com/](http://malikafavre.com/)
 
 Portfolios we did *not like*: 
 
-* TKTKTK
-
+* [https://dukeinsidejoke.wordpress.com/](https://dukeinsidejoke.wordpress.com/)
+* [http://www.areonmobasher.com/](http://www.areonmobasher.com/)
+* [http://www.thisiswesleyanderson.com/](http://www.thisiswesleyanderson.com/)
+* [https://studioschurk.nl/](https://studioschurk.nl/)
+* [http://www.danielspatzek.com/Home](http://www.danielspatzek.com/Home)
+* [http://toyfight.co/what/](http://toyfight.co/what/) 
+* [https://tim.blog/](https://tim.blog/)
+* [http://casey.nyc/](http://casey.nyc/)
+* [http://www.wadejeffree.com/projects/](http://www.wadejeffree.com/projects/)
+* [http://www.marleighculver.com/](http://www.marleighculver.com/)
 
 ## Information Architecture, Site Mapping and Planning Your Site's Content
 
