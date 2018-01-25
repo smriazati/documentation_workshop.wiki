@@ -37,6 +37,9 @@ Portfolios we *liked*:
 * [http://pollenlondon.com/interactive-web-design/](http://pollenlondon.com/interactive-web-design/)
 * [http://www.thebeastisback.com/](http://www.thebeastisback.com/)
 * [http://malikafavre.com/](http://malikafavre.com/)
+* [https://www.miuvermillion.com/portraits](https://www.miuvermillion.com/portraits)
+* [https://www.doryyounes.com/juice](https://www.doryyounes.com/juice)
+* h[ttps://www.corinneandrewsphotography.com/production](ttps://www.corinneandrewsphotography.com/production)
 
 Portfolios we did *not like*: 
 
