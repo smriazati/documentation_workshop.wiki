@@ -39,7 +39,7 @@ Portfolios we *liked*:
 * [http://malikafavre.com/](http://malikafavre.com/)
 * [https://www.miuvermillion.com/portraits](https://www.miuvermillion.com/portraits)
 * [https://www.doryyounes.com/juice](https://www.doryyounes.com/juice)
-* h[ttps://www.corinneandrewsphotography.com/production](ttps://www.corinneandrewsphotography.com/production)
+* [https://www.corinneandrewsphotography.com/production](https://www.corinneandrewsphotography.com/production)
 
 Portfolios we did *not like*: 
 
