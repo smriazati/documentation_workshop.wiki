@@ -4,7 +4,8 @@
 
 Let's work through this demo together to get you oriented to Illustrator's interface and tools.
 
-[https://drive.google.com/open?id=1UhLVHMFFzULRhfDO86uXin9Zlvos7j6e](Click here to download the file.)
+[https://drive.google.com/open?id=1UhLVHMFFzULRhfDO86uXin9Zlvos7j6e](Click here to download the demo)
+
 
 ## Resources
 [How To Get Started With Adobe Illustrator CC - 10 Things Beginners Want To Know How To Do](https://www.youtube.com/watch?v=Tw2qUdfvbEQ)
